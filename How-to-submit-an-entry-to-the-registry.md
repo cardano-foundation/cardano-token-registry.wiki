@@ -1,6 +1,6 @@
 ## Pre-Requisites
 
-To submit a metadata entry for a native asset on Cardano, you must first follow the steps in [How to prepare an entry for the registry](https://github.com/cardano-foundation/cardano-token-registry/wiki/How-to-prepare-an-entry-for-the-registry) and have a finalised metadata file ready for submission.
+To submit a metadata entry for a native asset on Cardano, you must first follow the steps in [How to prepare an entry for the registry](How-to-prepare-an-entry-for-the-registry) and have a finalised metadata file ready for submission.
 
 ## Step 1: Clone and fork the cardano-token-registry repository
 
