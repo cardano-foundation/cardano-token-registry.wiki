@@ -1,6 +1,4 @@
 # Step-By-Step Guides (Linux / Mac OS)
-
-# Step-By-Step Guides (Linux / Mac OS)
 - [[How to prepare an entry for the registry]] 
 - [[How to submit an entry to the registry]]
 
