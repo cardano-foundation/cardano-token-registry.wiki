@@ -25,5 +25,5 @@ $ git push submission HEAD
 
 ## Step 4: Make a pull request
 
-If the pull request validations pass, your submission will be reviewed and merged to the main branch subject to the [Registry Terms of Use](Registry_Terms_of_Use.md).
+If the pull request validations pass, your submission will be reviewed and merged to the main branch subject to the [Registry Terms of Use](https://github.com/cardano-foundation/cardano-token-registry/blob/master/Registry_Terms_of_Use.md).
 It may take a few hours following a merge to the main branch before your entry is added to the database and available via the api query.
