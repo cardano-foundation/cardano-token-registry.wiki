@@ -9,10 +9,10 @@ $ git clone git@github.com:cardano-foundation/cardano-token-registry.git
 $ cd cardano-token-registry
 $ git remote add submission git@github.com:<your-github-username>/cardano-token-registry
 ```
-## Step 2: Add your metadata entry to the 'registry' folder
+## Step 2: Add your metadata entry to the 'mappings' folder
 
 ```console
-$ cp /path-to-my-file/baa83...d65.json registry/
+$ cp /path-to-my-file/baa83...d65.json mappings/
 ```
 
 ## Step 3: Create a commit for the submission
