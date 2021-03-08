@@ -4,6 +4,6 @@
 
 # Frequently Asked Questions
 - [[Why hasn't my pull request (PR) been merged yet?]]
-- [[How do I update my entry in the registry?]] 
+- [[How do I update or delete my entry in the registry?]] 
 - [[How do I remove my entry from the registry?]]
 - [[Is my token name and ticker unique in the registry ?]] 
