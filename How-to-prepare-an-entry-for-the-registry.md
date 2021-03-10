@@ -53,7 +53,6 @@ Where `policy.json` is the monetary policy script file that hashes to the policy
 cardano-metadata-submitter baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65 \
   --ticker "TKN" \
   --url "https://finalfantasy.fandom.com/wiki/Gil" \
-  --unit "2,cents" \
   --logo "icon.png"
 ```
 
