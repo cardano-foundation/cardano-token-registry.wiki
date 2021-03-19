@@ -4,6 +4,6 @@ If the Pull Request passes validation (meaning you have signed the submission wi
 
 ### Steps
 
-- [Update](How-do-I-update-my-entry-in-the-registry) your entry by updating the value of the 'name' and 'description' fields to 'VOID'.
-- Submit a pull request 
+- [Update](How-do-I-update-my-entry-in-the-registry%3F) your entry by updating the value of the 'name' and 'description' fields to 'VOID'.
+- Submit a pull request.
 - Make sure to indicate in the title of your Pull Request that you would like the entry deleted.
