@@ -1,0 +1,9 @@
+Removing an entry from the registry is an ad-hoc process. If this was allowed without verification, anyone could delete anyone's metadata. The verification process is therefore identical to updating an entry, with the additional step of updating the value of the 'name' and 'description' fields to 'VOID' and explicitly mentioning in the title of your Pull Request that you would like the entry deleted.
+
+If the Pull Request passes validation (meaning you have signed the submission with the required key/s), the maintainers of the registry will delete your entry.
+
+### Steps
+
+- [Update](How-do-I-update-my-entry-in-the-registry) your entry by updating the value of the 'name' and 'description' fields to 'VOID'.
+- Submit a pull request 
+- Make sure to indicate in the title of your Pull Request that you would like the entry deleted.
