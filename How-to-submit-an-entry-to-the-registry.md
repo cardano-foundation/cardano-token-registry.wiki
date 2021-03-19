@@ -27,7 +27,7 @@ $ git push origin HEAD
 
 ## Step 4: Make a Pull Request
 
-Create a [Pull Request from your fork](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork).
+Create a [pull request from your fork](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork).
 
 If the pull request validations pass, your submission will be reviewed and merged to the main branch subject to the [Registry Terms of Use](https://github.com/cardano-foundation/cardano-token-registry/blob/master/Registry_Terms_of_Use.md).
 It may take a few hours following a merge to the main branch before your entry is added to the database and available via the api query.
