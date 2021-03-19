@@ -18,7 +18,7 @@ $ cp /path-to-my-file/baa83...d65.json mappings/
 ## Step 3: Create a commit for the submission
 
 ```console
-$ git add registry/baa83...d65.json
+$ git add mappings/baa83...d65.json
 $ git commit -m "Your Token Name"
 $ git push submission HEAD
 ```
