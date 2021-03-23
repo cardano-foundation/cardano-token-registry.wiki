@@ -7,3 +7,4 @@
 - [[How do I update my entry in the registry?]] 
 - [[How do I delete my entry from the registry?]] 
 - [[Is my token name and ticker unique in the registry ?]] 
+- [[Why has my pull request (PR) been closed?]]
