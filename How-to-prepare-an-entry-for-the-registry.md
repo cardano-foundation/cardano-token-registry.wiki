@@ -8,7 +8,7 @@ After creating a native asset on Cardano you will need the following to proceed 
 - The assetName associated with the monetary policy script.
 - The policyId of the monetary policy script.
 - The private key/s used to define your asset policy.
-- Install `cardano-metadata-submitter` (see [cardano-metadata-submitter](https://github.com/input-output-hk/cardano-metadata-submitter)).
+- Install `offchain-metadata-tools` (see [offchain-metadata-tools](https://github.com/input-output-hk/offchain-metadata-tools)).
 
 ## Step 1: Generate the 'subject' for your entry
 
@@ -33,14 +33,14 @@ $ echo -n "myassetname" | xxd -ps
 - Initialise a new draft entry for the subject using `cardano-metadata-submitter`
 
 ```console
-cardano-metadata-submitter --init baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65
+token-metadata-creator entry --init baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65
 ```
 This creates a draft JSON file named after your subject.
 
 ## Step 3: Add required fields 
 
 ```console
-cardano-metadata-submitter baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65 \
+token-metadata-creator entry baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65 \
   --name "My Gaming Token" \
   --description "A currency for the Metaverse." \
   --policy policy.json
@@ -50,7 +50,7 @@ Where `policy.json` is the monetary policy script file that hashes to the policy
 ## Step 4: Add optional fields 
 
 ```console
-cardano-metadata-submitter baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65 \
+token-metadata-creator entry baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65 \
   --ticker "TKN" \
   --url "https://finalfantasy.fandom.com/wiki/Gil" \
   --logo "icon.png"
@@ -58,10 +58,10 @@ cardano-metadata-submitter baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776
 
 ## Step 5: Sign your metadata
 
-Each metadata item must be signed with the key/s used to define your asset policy. For this example we assume only a single signing key is required to validate the monetary policy script and that all metadata fields will be signed at once with the signing key file. Please refer to [cardano-metadata-submitter](https://github.com/input-output-hk/cardano-metadata-submitter) for more granular options.
+Each metadata item must be signed with the key/s used to define your asset policy. For this example we assume only a single signing key is required to validate the monetary policy script and that all metadata fields will be signed at once with the signing key file. Please refer to [offchain-metadata-tools](https://github.com/input-output-hk/offchain-metadata-tools) for more granular options.
 
 ```console
-cardano-metadata-submitter baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65 -a policy.skey
+token-metadata-creator entry baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65 -a policy.skey
 ```
 
 ## Step 6: Finalise your entry
@@ -69,7 +69,7 @@ cardano-metadata-submitter baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776
 This will run some additional validations on your submission and check that it is considered valid.
 
 ```console
-cardano-metadata-submitter baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65 --finalize
+token-metadata-creator entry baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65 --finalize
 ```
 Your finalised metadata file is now ready to submit to the [cardano-token-registry](https://github.com/cardano-foundation/cardano-token-registry). Follow [these steps](How-to-submit-an-entry-to-the-registry) to proceed with the submission.
 
