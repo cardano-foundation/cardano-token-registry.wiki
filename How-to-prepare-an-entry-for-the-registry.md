@@ -1,8 +1,8 @@
 ## Pre-Requisites
 
-To register metadata mappings for a native asset on Cardano, you should have some existing knowledge about native assets on Cardano. Start by reading through the [developer guide on Native Assets](https://developers.cardano.org/en/development-environments/native-tokens/native-tokens/).    
+To register native token mappings, it is recommended to have pre-existing knowledge about Cardano native assets. Start by reading through the [developer guide on Native Assets](https://developers.cardano.org/en/development-environments/native-tokens/native-tokens/).    
 
-After creating a native asset on Cardano you will need the following to proceed with the steps to generate an entry for the registry:     
+After creating a Cardano native asset you will need the following to proceed with the steps to generate a mapping for the registry:     
 
 - The monetary policy script for your native asset.
 - The assetName associated with the monetary policy script.
@@ -10,9 +10,9 @@ After creating a native asset on Cardano you will need the following to proceed 
 - The private key/s used to define your asset policy.
 - Install `offchain-metadata-tools` (see [offchain-metadata-tools](https://github.com/input-output-hk/offchain-metadata-tools)).
 
-## Step 1: Generate the 'subject' for your entry
+## Step 1: Generate the 'subject'
 
-To create a new entry, you must first obtain your metadata subject. The subject is defined as the concatenation of the base16-encoded policyId and base16-encoded assetName of your asset. In case your assetName is empty, then the policyId is your subject.
+To create a new mapping, you must first obtain your metadata subject. The subject is defined as the concatenation of the base16-encoded policyId and base16-encoded assetName of your asset. In case your assetName is empty, then the policyId is your subject.
 
 For this example, we will consider the following native asset:
 
@@ -64,12 +64,12 @@ Each metadata item must be signed with the key/s used to define your asset polic
 token-metadata-creator entry baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65 -a policy.skey
 ```
 
-## Step 6: Finalise your entry
+## Step 6: Finalize your mapping
 
 This will run some additional validations on your submission and check that it is considered valid.
 
 ```console
 token-metadata-creator entry baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65 --finalize
 ```
-Your finalised metadata file is now ready to submit to the [cardano-token-registry](https://github.com/cardano-foundation/cardano-token-registry). Follow [these steps](How-to-submit-an-entry-to-the-registry) to proceed with the submission.
+Your finalized metadata file is now ready to submit to the [cardano-token-registry](https://github.com/cardano-foundation/cardano-token-registry). Follow [these steps](How-to-submit-an-entry-to-the-registry) to proceed with the submission.
 
