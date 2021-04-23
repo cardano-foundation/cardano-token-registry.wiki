@@ -1,6 +1,6 @@
 ## Pre-Requisites
 
-To register native token mappings, it is recommended to have pre-existing knowledge about Cardano native assets. Start by reading through the [developer guide on Native Assets](https://developers.cardano.org/en/development-environments/native-tokens/native-tokens/).    
+To register native token mappings, it is recommended to have pre-existing knowledge about Cardano native assets. Start by reading through the [developer guide on Native Assets](https://docs.cardano.org/en/latest/native-tokens/learn-about-native-tokens.html).    
 
 After creating a Cardano native asset you will need the following to proceed with the steps to generate a mapping for the registry:     
 
