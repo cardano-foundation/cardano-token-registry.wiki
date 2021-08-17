@@ -1,5 +1,5 @@
 # Step-By-Step Guides (Linux / Mac OS)
-- [[How to prepare an entry for the registry]] 
+- [[How to prepare an entry for the registry (NA policy script)]] 
 - [[How to submit an entry to the registry]]
 
 # Frequently Asked Questions
