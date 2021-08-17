@@ -8,7 +8,7 @@ For a Plutus script, you will need the following to proceed with the steps to ge
 
 ## Step 1: Generate the 'subject'
 
-To create a new mapping, you must first obtain your metadata subject. For a Plutus script, the subject defined as the blake2b-224
+To create a new mapping, you must first obtain your metadata subject. For a Plutus script, the subject is defined as the blake2b-224
 hash of the serialized Plutus script.
 
 For this example, we will consider the following subject:
