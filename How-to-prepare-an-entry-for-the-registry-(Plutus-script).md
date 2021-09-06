@@ -2,18 +2,33 @@
 
 For a Plutus script, you will need the following to proceed with the steps to generate a mapping for the registry:     
 
-- Serialized Plutus script
+- The Plutus script for your native asset.
+- The assetName associated with the script.
 - A set of trusted keys managed by the user, to sign your registry entries.
 - Install `offchain-metadata-tools` (see [offchain-metadata-tools](https://github.com/input-output-hk/offchain-metadata-tools)).
 
 ## Step 1: Generate the 'subject'
 
-To create a new mapping, you must first obtain your metadata subject. For a Plutus script, the subject is defined as the blake2b-224
-hash of the serialized Plutus script.
+To create a new mapping, you must first obtain your metadata subject. The subject is defined as the concatenation of the base16-encoded policyId and base16-encoded assetName of your asset. In case your assetName is empty, then the policyId is your subject.
 
-For this example, we will consider the following subject:
+First obtain the policyId:
 
-`19309eb9c066253cede617dc635223ace320ae0bbdd5bd1968439cd0`
+`cardano-cli transaction policyid --script-file <my_minting_script.plutus>`
+`baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f`
+
+For this example, we will consider the following native asset:
+
+`baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f.myassetname`
+
+- Base16 encode your assetName:
+
+```console
+$ echo -n "myassetname" | xxd -ps
+6d7961737365746e616d65
+```
+- Concatenate the policyId with the base16-encoded assetName to obtain the 'subject' for your entry: 
+
+`baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65`
 
 
 ## Step 2: Prepare a draft entry
