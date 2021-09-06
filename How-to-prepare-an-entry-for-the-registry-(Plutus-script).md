@@ -36,14 +36,14 @@ $ echo -n "myassetname" | xxd -ps
 - Initialise a new draft entry for the subject using `token-metadata-creator`
 
 ```console
-token-metadata-creator entry --init baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f
+token-metadata-creator entry --init baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65
 ```
 This creates a draft JSON file named after your subject.
 
 ## Step 3: Add required fields 
 
 ```console
-token-metadata-creator entry baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f \
+token-metadata-creator entry baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65 \
   --name "My Gaming Token" \
   --description "A currency for the Metaverse." \
 ```
@@ -51,7 +51,7 @@ token-metadata-creator entry baa836fef09cb35e180fce4b55ded152907af1e2c840ed52187
 ## Step 4: Add optional fields 
 
 ```console
-token-metadata-creator entry baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f \
+token-metadata-creator entry baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65 \
   --ticker "TKN" \
   --url "https://finalfantasy.fandom.com/wiki/Gil" \
   --logo "icon.png" \
@@ -63,7 +63,7 @@ token-metadata-creator entry baa836fef09cb35e180fce4b55ded152907af1e2c840ed52187
 Each metadata item must be signed with a set of trusted keys managed by the user.
 
 ```console
-token-metadata-creator entry baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f -a owner.skey
+token-metadata-creator entry baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65 -a owner.skey
 ```
 
 ## Step 6: Finalize your mapping
@@ -71,7 +71,7 @@ token-metadata-creator entry baa836fef09cb35e180fce4b55ded152907af1e2c840ed52187
 This will run some additional validations on your submission and check that it is considered valid.
 
 ```console
-token-metadata-creator entry baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f --finalize
+token-metadata-creator entry baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65 --finalize
 ```
 Your finalized metadata file is now ready to submit to the [cardano-token-registry](https://github.com/cardano-foundation/cardano-token-registry). Follow [these steps](How-to-submit-an-entry-to-the-registry) to proceed with the submission.
 
