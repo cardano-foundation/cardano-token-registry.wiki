@@ -26,7 +26,7 @@ $ echo -n "myassetname" | xxd -ps
 ```
 - Concatenate the policyId with the base16-encoded assetName to obtain the 'subject' for your entry: 
 
-_baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f_**6d7961737365746e616d65**
+`baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65`
 
 ## Step 2: Prepare a draft entry
 
