@@ -12,11 +12,11 @@ After creating a Cardano native asset you will need the following to proceed wit
 
 ## Step 1: Generate the 'subject'
 
-To create a new mapping, you must first obtain your metadata subject. The subject is defined as the concatenation of the base16-encoded policyId and base16-encoded assetName of your asset. In case your assetName is empty, then the policyId is your subject.
+To create a new mapping, you must first obtain your metadata subject. The subject is defined as the concatenation of the base16-encoded policyId and base16-encoded name of your asset. In case your asset name is empty, then the policyId is your subject.
 
 For this example, we will consider the following native asset:
 
-`baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f.myassetname`
+`policyId="baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f"` `assetName="myassetname"`
 
 - Base16 encode your assetName:
 
@@ -26,7 +26,7 @@ $ echo -n "myassetname" | xxd -ps
 ```
 - Concatenate the policyId with the base16-encoded assetName to obtain the 'subject' for your entry: 
 
-`baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65`
+`_baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f_**6d7961737365746e616d65**`
 
 ## Step 2: Prepare a draft entry
 
