@@ -9,4 +9,50 @@ Basically for updating metadata entries in the token registry the process is the
 6. Submit a new pull request
 
 ## Example 1 starting from scratch
-## Example 2 starting with an existing draft file
+We want to update the `description` property of the following metadata file that has already been registered.
+```json
+{}
+```
+
+### Step 1: Create a new draft file with the same 
+```console
+token-metadata-creator entry --init baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65
+```
+### Step 2: Add the properties including the updated value for the `description` property: 
+```console
+token-metadata-creator entry baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65 \
+  --name "My updated Gaming Token name" \
+  --description "My updated description." \
+  --policy policy.json \
+  --ticker "TKN" \
+  --url "https://finalfantasy.fandom.com/wiki/Gil" \
+  --logo "icon.png" \
+  --decimals 4  
+```
+### REMARK: If you still have the draft file available from the previous metadata creation process, open an editor, edit the property values manually and continue with step 3.
+
+### Step 3: Edit `sequenceNumber``
+Open a file editor and increment the `sequenceNumber` field of each property that has been updated. This results in the following draft file:
+```json
+{}
+```
+###
+
+### Step 3: Sign and finalize the metadata file.
+* Sign the file via
+```console
+token-metadata-creator entry baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65 -a policy.skey
+````
+
+* Finalize the file via
+```console
+token-metadata-creator entry baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65 --finalize
+```
+
+The finalized file looks like:
+```json
+{}
+```
+
+### Step 4 PR
+Follow the instructions provided [here](How-to-submit-an-entry-to-the-registry).
