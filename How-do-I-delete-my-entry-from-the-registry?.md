@@ -10,7 +10,7 @@ If the Pull Request passes validation (meaning you have signed the submission wi
 
 ## Example
 
-Following along the example provided in [How do I update my entry in the registry?](How_do_I_update_my_entry_in_the_registry) we change the `name` and `description` properties to the value `VOID`, increment the `sequenceNumber` fields of those properties and again sign and finalize the file. 
+Following along the example provided in [How do I update my entry in the registry?](How-do-I-update-my-entry-in-the-registry%3F) we change the `name` and `description` properties to the value `VOID`, increment the `sequenceNumber` fields of those properties and again sign and finalize the file. 
 
 Considering that the "old" metadata file is still available on your local machine the sequence of the following commands does the job:
 ```console
