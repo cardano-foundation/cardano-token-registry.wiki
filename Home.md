@@ -4,6 +4,7 @@
 - [[How to submit an entry to the registry]]
 
 # Frequently Asked Questions
+- [[Where do I register my metadata for assets that exist on one of the publicly available testnets (e.g. preview, preprod environments) only?]]
 - [[Why hasn't my pull request (PR) been merged yet?]]
 - [[How do I update my entry in the registry?]] 
 - [[How do I delete my entry from the registry?]] 
