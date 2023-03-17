@@ -28,6 +28,8 @@ $ echo -n "myassetname" | xxd -ps
 
 `baa836fef09cb35e180fce4b55ded152907af1e2c840ed5218776f2f6d7961737365746e616d65`
 
+**REMARK: With the current approach it is essential that the subject string is all lower case.**
+
 ## Step 2: Prepare a draft entry
 
 - Initialise a new draft entry for the subject using `token-metadata-creator`
